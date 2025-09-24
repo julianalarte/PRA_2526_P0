@@ -1,7 +1,15 @@
 #include "BrazoRobotico.h"
 
-BrazoRobotico::BrazoRobotico(double x_inicial, double y_inicial, double z_inicial)
+/*BrazoRobotico::BrazoRobotico(double x_inicial, double y_inicial, double z_inicial)
     : x(x_inicial), y(y_inicial), z(z_inicial), sujetando(false) {}
+*/
+
+BrazoRobotico::BrazoRobotico(double x_inicial, double y_inicial, double z_inicial) {
+    x = x_inicial;
+    y = y_inicial;
+    z = z_inicial;
+    sujetando = false;
+}
 
 double BrazoRobotico::getX() const {
     return x;
